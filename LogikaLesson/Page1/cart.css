@@ -92,3 +92,15 @@ color:#b8bee4;
 font-family: 'Play', sans-serif;
 font-size:25px;
 }
+.clear {
+    display:block;
+    margin: auto auto;
+    transition:0.4s;
+    background-color:rgb(107, 121, 253);
+    color:white;
+    font-family: 'Play', sans-serif;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    padding:10px 20px;
+}

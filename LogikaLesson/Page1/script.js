@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   const btn = document.querySelectorAll('.card-btn');
   const icon = document.querySelector('.icon');
+  const clearBtn = document.querySelector('.clear');   
 
     icon.onclick = function() {
 icon.style.animation = 'spin 2.5s ease 1';
@@ -44,7 +45,7 @@ icon.style.backgroundColor = '#f0f0f0';
       768: {
         slidesPerView: 2,
       },
-      1024: {
+      1024: { 
         slidesPerView: 3,
       },
     },
@@ -86,10 +87,10 @@ document.getElementById('total').textContent = total;
 
 function clearCart() {
 if(confirm('Ви впевнені, що хочете очистити кошик?')) {
-
+  clearBtn.innerHTML = 'Кошик очищено!';
     localStorage.removeItem('cart');
-
     location.reload();
+    
 }else {
     return;
 }};
